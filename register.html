@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Educa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">Educa.</a>
+            <ul class="navbar-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-toggle"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container" style="max-width: 500px;">
+            <div style="background: var(--bg-main); padding: 3rem; border-radius: var(--radius-lg); border: 1px solid var(--border-color);">
+                <h1 class="text-center" style="margin-bottom: 0.5rem;">Create Account</h1>
+                <p class="text-center" style="color: var(--text-secondary); margin-bottom: 2rem;">
+                    Join thousands of learners today
+                </p>
+
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" name="name" class="form-input" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" name="email" class="form-input" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" name="password" class="form-input" placeholder="Create a password" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Confirm Password</label>
+                        <input type="password" name="confirmPassword" class="form-input" placeholder="Confirm your password" required>
+                    </div>
+
+                    <label class="form-checkbox" style="margin-bottom: 1.5rem;">
+                        <input type="checkbox" required>
+                        <span style="color: var(--text-secondary); font-size: 0.875rem;">
+                            I agree to the Terms of Service and Privacy Policy
+                        </span>
+                    </label>
+
+                    <button type="submit" class="btn btn-primary btn-block mb-1">Create Account</button>
+
+                    <div class="text-center" style="color: var(--text-secondary); font-size: 0.875rem;">
+                        Already have an account? 
+                        <a href="login.html" style="color: var(--primary-olive); font-weight: 600;">Login here</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-section"><h3>Educa.</h3><p>Empowering learners worldwide with quality education and skill development opportunities.</p></div>
+            <div class="footer-section"><h4>Quick Links</h4><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="courses.html">Courses</a><a href="teachers.html">Teachers</a><a href="contact.html">Contact</a></div></div>
+            <div class="footer-section"><h4>Categories</h4><div class="footer-links"><a href="courses.html?category=development">Development</a><a href="courses.html?category=design">Design</a><a href="courses.html?category=business">Business</a><a href="courses.html?category=marketing">Marketing</a></div></div>
+            <div class="footer-section"><h4>Contact</h4><p>support@educa.com</p><p>+1 (555) 123-4567</p></div>
+        </div>
+        <div class="footer-bottom">© copyright @ 2026 by miss. Faika Khan | all rights reserved!</div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

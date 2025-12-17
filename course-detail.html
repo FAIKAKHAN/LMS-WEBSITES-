@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View detailed course information, syllabus, and instructor details.">
+    <title>Course Details - Educa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">Educa.</a>
+            <ul class="navbar-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html" class="btn btn-primary">Login</a></li>
+            </ul>
+            <button class="mobile-toggle" aria-label="Toggle mobile menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container">
+            <button class="back-btn" onclick="window.location.href='courses.html'">← Back to Courses</button>
+            
+            <div class="course-detail-grid">
+                <div>
+                    <div class="course-hero-image" style="background: #D84A38;">HTML5</div>
+                    <h1 style="margin-bottom: 1rem;">Complete HTML Tutorial</h1>
+                    <p style="color: var(--text-secondary); font-size: 1.125rem; line-height: 1.6; margin-bottom: 2rem;">
+                        Master HTML from scratch with hands-on projects and real-world examples. This comprehensive course covers everything from basic tags to advanced HTML5 APIs, making you proficient in web structure and semantics.
+                    </p>
+
+                    <div class="course-info-grid">
+                        <div class="course-info-item">
+                            <div class="course-info-label">Instructor</div>
+                            <div class="course-info-value">Olivia Martin</div>
+                        </div>
+                        <div class="course-info-item">
+                            <div class="course-info-label">Level</div>
+                            <div class="course-info-value">Beginner</div>
+                        </div>
+                        <div class="course-info-item">
+                            <div class="course-info-label">Videos</div>
+                            <div class="course-info-value">10 Lessons</div>
+                        </div>
+                        <div class="course-info-item">
+                            <div class="course-info-label">Students</div>
+                            <div class="course-info-value">2,340</div>
+                        </div>
+                    </div>
+
+                    <div class="syllabus-box">
+                        <h2 style="margin-bottom: 1.5rem;">Course Syllabus</h2>
+                        <div class="syllabus-item">
+                            <svg class="syllabus-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                            <span>HTML Basics and Document Structure</span>
+                        </div>
+                        <div class="syllabus-item">
+                            <svg class="syllabus-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                            <span>Semantic HTML Elements</span>
+                        </div>
+                        <div class="syllabus-item">
+                            <svg class="syllabus-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                            <span>Forms and Input Validation</span>
+                        </div>
+                        <div class="syllabus-item">
+                            <svg class="syllabus-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                            <span>Accessibility Best Practices</span>
+                        </div>
+                        <div class="syllabus-item">
+                            <svg class="syllabus-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                            <span>HTML5 APIs and Modern Features</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-sidebar">
+                    <div class="price-box">
+                        <div class="course-price">Free</div>
+                        <button class="btn btn-primary btn-block mb-1 btn-enroll">Enroll Now</button>
+                        <div class="price-guarantee">30-day money-back guarantee</div>
+
+                        <div class="course-includes">
+                            <h3>This course includes:</h3>
+                            <div class="includes-list">
+                                <div class="includes-item">
+                                    <svg class="includes-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                    </svg>
+                                    <span>Lifetime access</span>
+                                </div>
+                                <div class="includes-item">
+                                    <svg class="includes-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                    </svg>
+                                    <span>Certificate of completion</span>
+                                </div>
+                                <div class="includes-item">
+                                    <svg class="includes-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                    </svg>
+                                    <span>Downloadable resources</span>
+                                </div>
+                                <div class="includes-item">
+                                    <svg class="includes-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                    </svg>
+                                    <span>Mobile and TV access</span>
+                                </div>
+                                <div class="includes-item">
+                                    <svg class="includes-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                    </svg>
+                                    <span>Assignments and quizzes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3>Educa.</h3>
+                <p>Empowering learners worldwide with quality education and skill development opportunities.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="teachers.html">Teachers</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Categories</h4>
+                <div class="footer-links">
+                    <a href="courses.html?category=development">Development</a>
+                    <a href="courses.html?category=design">Design</a>
+                    <a href="courses.html?category=business">Business</a>
+                    <a href="courses.html?category=marketing">Marketing</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>support@educa.com</p>
+                <p>+1 (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © copyright @ 2026 by miss. Faika Khan | all rights reserved!
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

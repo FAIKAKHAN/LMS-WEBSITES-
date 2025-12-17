@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Educa - Learn Without Limits. Master new skills with expert-led courses and unlock your potential.">
+    <meta name="keywords" content="online learning, courses, education, skills, training">
+    <title>Educa - Learn Without Limits | Online Learning Platform</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+    
+    <!-- ===== NAVIGATION BAR ===== -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">Educa.</a>
+            
+            <ul class="navbar-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html" class="btn btn-primary">Login</a></li>
+            </ul>
+            
+            <button class="mobile-toggle" aria-label="Toggle mobile menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Learn Without Limits</h1>
+            <p>Master new skills with expert-led courses. Start your learning journey today and unlock your potential.</p>
+            <div class="hero-buttons">
+                <a href="courses.html" class="btn btn-primary">Explore Courses →</a>
+                <a href="register.html" class="btn btn-secondary">Join Now</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== TOP CATEGORIES ===== -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Top Categories</h2>
+            <div class="grid grid-4">
+                <div class="category-card" data-category="development">
+                    <div class="category-icon">💻</div>
+                    <div class="category-name">Development</div>
+                    <div class="category-count">45 courses</div>
+                </div>
+                <div class="category-card" data-category="business">
+                    <div class="category-icon">📊</div>
+                    <div class="category-name">Business</div>
+                    <div class="category-count">32 courses</div>
+                </div>
+                <div class="category-card" data-category="design">
+                    <div class="category-icon">🎨</div>
+                    <div class="category-name">Design</div>
+                    <div class="category-count">28 courses</div>
+                </div>
+                <div class="category-card" data-category="marketing">
+                    <div class="category-icon">📈</div>
+                    <div class="category-name">Marketing</div>
+                    <div class="category-count">24 courses</div>
+                </div>
+                <div class="category-card" data-category="music">
+                    <div class="category-icon">🎵</div>
+                    <div class="category-name">Music</div>
+                    <div class="category-count">18 courses</div>
+                </div>
+                <div class="category-card" data-category="photography">
+                    <div class="category-icon">📷</div>
+                    <div class="category-name">Photography</div>
+                    <div class="category-count">15 courses</div>
+                </div>
+                <div class="category-card" data-category="software">
+                    <div class="category-icon">⚙️</div>
+                    <div class="category-name">Software</div>
+                    <div class="category-count">38 courses</div>
+                </div>
+                <div class="category-card" data-category="science">
+                    <div class="category-icon">🔬</div>
+                    <div class="category-name">Science</div>
+                    <div class="category-count">22 courses</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== POPULAR COURSES ===== -->
+    <section class="section section-bg">
+        <div class="container">
+            <h2 class="section-title">Popular Courses</h2>
+            <div class="grid grid-3">
+                <!-- Course Card 1 -->
+                <div class="card course-card" data-category="development">
+                    <div class="card-image" style="background: #D84A38;">HTML5</div>
+                    <div class="card-content">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span class="card-badge">10 videos</span>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">Free</span>
+                        </div>
+                        <h3 class="card-title">Complete HTML Tutorial</h3>
+                        <div class="card-meta">
+                            <span>👤</span>
+                            <span>Olivia Martin</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="rating" data-rating="4.8"></div>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">2,340 students</span>
+                        </div>
+                        <a href="course-detail.html?id=1" class="btn btn-primary btn-block mt-1">View Course</a>
+                    </div>
+                </div>
+                
+                <!-- Course Card 2 -->
+                <div class="card course-card" data-category="design">
+                    <div class="card-image" style="background: #264DE4;">CSS3</div>
+                    <div class="card-content">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span class="card-badge">10 videos</span>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">Free</span>
+                        </div>
+                        <h3 class="card-title">Complete CSS Tutorial</h3>
+                        <div class="card-meta">
+                            <span>👤</span>
+                            <span>Ethan Clark</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="rating" data-rating="4.9"></div>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">1,890 students</span>
+                        </div>
+                        <a href="course-detail.html?id=2" class="btn btn-primary btn-block mt-1">View Course</a>
+                    </div>
+                </div>
+                
+                <!-- Course Card 3 -->
+                <div class="card course-card" data-category="development">
+                    <div class="card-image" style="background: #F7931E;">JS</div>
+                    <div class="card-content">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span class="card-badge">10 videos</span>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">Free</span>
+                        </div>
+                        <h3 class="card-title">Complete JavaScript Tutorial</h3>
+                        <div class="card-meta">
+                            <span>👤</span>
+                            <span>Ryan Miller</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="rating" data-rating="4.9"></div>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">3,120 students</span>
+                        </div>
+                        <a href="course-detail.html?id=3" class="btn btn-primary btn-block mt-1">View Course</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <a href="courses.html" class="btn btn-primary">View All Courses</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Educa</h2>
+            <div class="grid grid-4">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="7"></circle>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Expert Instructors</h3>
+                    <p class="feature-desc">Learn from industry professionals with years of real-world experience</p>
+                </div>
+                
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Learn Anytime</h3>
+                    <p class="feature-desc">Access courses 24/7 at your own pace from anywhere in the world</p>
+                </div>
+                
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Quality Content</h3>
+                    <p class="feature-desc">High-quality video lessons with downloadable resources and materials</p>
+                </div>
+                
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Certificate</h3>
+                    <p class="feature-desc">Earn recognized certificates upon course completion to showcase your skills</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section section-bg">
+        <div class="container">
+            <h2 class="section-title">What Our Students Say</h2>
+            <div class="grid grid-3">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-text">"Educa transformed my career. The courses are well-structured and the instructors are amazing!"</p>
+                    <div class="testimonial-author">Sarah Johnson</div>
+                    <div class="testimonial-role">Web Developer</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-text">"Best learning platform I have used. The quality of content is outstanding and truly professional."</p>
+                    <div class="testimonial-author">Michael Chen</div>
+                    <div class="testimonial-role">Designer</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-text">"I learned more here in 3 months than I did in a year of self-study. Highly recommended!"</p>
+                    <div class="testimonial-author">Emily Davis</div>
+                    <div class="testimonial-role">Student</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== STATS SECTION ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="stats-grid">
+                <div>
+                    <div class="stat-number">10,000+</div>
+                    <div class="stat-label">Students Enrolled</div>
+                </div>
+                <div>
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Expert Instructors</div>
+                </div>
+                <div>
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Quality Courses</div>
+                </div>
+                <div>
+                    <div class="stat-number">95%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3>Educa.</h3>
+                <p>Empowering learners worldwide with quality education and skill development opportunities.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="teachers.html">Teachers</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Categories</h4>
+                <div class="footer-links">
+                    <a href="courses.html?category=development">Development</a>
+                    <a href="courses.html?category=design">Design</a>
+                    <a href="courses.html?category=business">Business</a>
+                    <a href="courses.html?category=marketing">Marketing</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>support@educa.com</p>
+                <p>+1 (555) 123-4567</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            © copyright @ 2026 by miss. Faika Khan | all rights reserved!
+        </div>
+    </footer>
+    
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

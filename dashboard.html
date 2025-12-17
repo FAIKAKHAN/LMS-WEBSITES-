@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Dashboard - Manage your courses and learning progress">
+    <title>Dashboard - Educa</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+    
+    <!-- ===== NAVIGATION BAR ===== -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">Educa.</a>
+            
+            <ul class="navbar-menu">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="courses.html">Browse Courses</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" class="logout-btn" style="color: var(--primary-olive); font-weight: 600;">Logout</a></li>
+            </ul>
+            
+            <button class="mobile-toggle" aria-label="Toggle mobile menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- ===== DASHBOARD HEADER ===== -->
+    <section class="section" style="padding-top: 3rem; padding-bottom: 2rem;">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+                <div>
+                    <h1 style="margin-bottom: 0.5rem;">Welcome back, <span class="dashboard-welcome-name">Khan Faika</span>!</h1>
+                    <p style="color: var(--text-secondary);">Continue your learning journey</p>
+                </div>
+                <div>
+                    <span style="color: var(--text-secondary); margin-right: 0.5rem;">Student</span>
+                    <a href="#" class="btn btn-primary">View Profile</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== QUICK OPTIONS SECTION ===== -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <h2 style="margin-bottom: 2rem; color: var(--text-primary);">Quick Options</h2>
+            
+            <div class="dashboard-grid">
+                <!-- Likes and Comments -->
+                <div class="dashboard-card">
+                    <h3 style="color: var(--text-primary); margin-bottom: 1.5rem;">Likes And Comments</h3>
+                    
+                    <div class="dashboard-stat">
+                        <div class="dashboard-stat-label">total likes : 25</div>
+                        <button class="dashboard-btn">View Likes</button>
+                    </div>
+                    
+                    <div class="dashboard-stat">
+                        <div class="dashboard-stat-label">total comments : 12</div>
+                        <button class="dashboard-btn">View Comments</button>
+                    </div>
+                    
+                    <div class="dashboard-stat">
+                        <div class="dashboard-stat-label">saved playlists : 4</div>
+                        <button class="dashboard-btn">View Playlists</button>
+                    </div>
+                </div>
+                
+                <!-- Top Categories -->
+                <div class="dashboard-card">
+                    <h3 style="color: var(--text-primary); margin-bottom: 1.5rem;">Top Categories</h3>
+                    
+                    <div class="category-list">
+                        <div class="category-item" data-category="development">💻 development</div>
+                        <div class="category-item" data-category="business">📊 business</div>
+                        <div class="category-item" data-category="design">🎨 design</div>
+                        <div class="category-item" data-category="marketing">📈 marketing</div>
+                        <div class="category-item" data-category="music">🎵 music</div>
+                        <div class="category-item" data-category="photography">📷 photography</div>
+                        <div class="category-item" data-category="software">⚙️ software</div>
+                        <div class="category-item" data-category="science">🔬 science</div>
+                    </div>
+                </div>
+                
+                <!-- Popular Topics -->
+                <div class="dashboard-card">
+                    <h3 style="color: var(--text-primary); margin-bottom: 1.5rem;">Popular Topics</h3>
+                    
+                    <div class="topic-tags">
+                        <div class="topic-tag">💻 HTML</div>
+                        <div class="topic-tag">🎨 CSS</div>
+                        <div class="topic-tag">⚡ javascript</div>
+                        <div class="topic-tag">⚛️ react</div>
+                        <div class="topic-tag">🐘 PHP</div>
+                        <div class="topic-tag">📱 bootstrap</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== MY COURSES SECTION ===== -->
+    <section class="section">
+        <div class="container">
+            <h2 style="margin-bottom: 2rem; color: var(--text-primary);">My Courses</h2>
+            
+            <div class="grid grid-3">
+                <!-- Course Card 1 -->
+                <div class="card course-card" data-category="development">
+                    <div class="card-image" style="background: #D84A38;">HTML5</div>
+                    <div class="card-content">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span class="card-badge">10 videos</span>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">Free</span>
+                        </div>
+                        <h3 class="card-title">Complete HTML Tutorial</h3>
+                        <div class="card-meta">
+                            <span>👤</span>
+                            <span>Olivia Martin</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="rating" data-rating="4.8"></div>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">2,340 students</span>
+                        </div>
+                        <a href="course-detail.html?id=1" class="btn btn-primary btn-block mt-1">Continue Learning</a>
+                    </div>
+                </div>
+                
+                <!-- Course Card 2 -->
+                <div class="card course-card" data-category="design">
+                    <div class="card-image" style="background: #264DE4;">CSS3</div>
+                    <div class="card-content">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span class="card-badge">10 videos</span>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">Free</span>
+                        </div>
+                        <h3 class="card-title">Complete CSS Tutorial</h3>
+                        <div class="card-meta">
+                            <span>👤</span>
+                            <span>Ethan Clark</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="rating" data-rating="4.9"></div>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">1,890 students</span>
+                        </div>
+                        <a href="course-detail.html?id=2" class="btn btn-primary btn-block mt-1">Continue Learning</a>
+                    </div>
+                </div>
+                
+                <!-- Course Card 3 -->
+                <div class="card course-card" data-category="development">
+                    <div class="card-image" style="background: #F7931E;">JS</div>
+                    <div class="card-content">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span class="card-badge">10 videos</span>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">Free</span>
+                        </div>
+                        <h3 class="card-title">Complete JavaScript Tutorial</h3>
+                        <div class="card-meta">
+                            <span>👤</span>
+                            <span>Ryan Miller</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="rating" data-rating="4.9"></div>
+                            <span style="color: var(--text-secondary); font-size: 0.875rem;">3,120 students</span>
+                        </div>
+                        <a href="course-detail.html?id=3" class="btn btn-primary btn-block mt-1">Continue Learning</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <a href="courses.html" class="btn btn-secondary">Browse More Courses</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3>Educa.</h3>
+                <p>Empowering learners worldwide with quality education and skill development opportunities.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="teachers.html">Teachers</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Categories</h4>
+                <div class="footer-links">
+                    <a href="courses.html?category=development">Development</a>
+                    <a href="courses.html?category=design">Design</a>
+                    <a href="courses.html?category=business">Business</a>
+                    <a href="courses.html?category=marketing">Marketing</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>support@educa.com</p>
+                <p>+1 (555) 123-4567</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            © copyright @ 2026 by miss. Faika Khan | all rights reserved!
+        </div>
+    </footer>
+    
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
